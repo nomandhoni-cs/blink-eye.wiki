@@ -1,4 +1,4 @@
-#+TITLE: Blink Eye - A minimalist eye care reminder app for Windows, macOS, and Linux.
+#+TITLE: Blink Eye - A minimalist Eye Care & Break Timer app for Windows, macOS, and Linux.
 #+AUTHOR: Blink Eye Team
 #+OPTIONS: toc:nil
 [[https://raw.githubusercontent.com/nomandhoni-cs/blink-eye/master/website/public/logo.png]]
