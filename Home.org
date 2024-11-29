@@ -1,3 +1,91 @@
+#+TITLE: Blink Eye - A minimalist eye care reminder app for Windows, macOS, and Linux.
+#+AUTHOR: Blink Eye Team
+#+OPTIONS: toc:nil
+[[https://raw.githubusercontent.com/nomandhoni-cs/blink-eye/master/website/public/logo.png]]
+
+** Introduction
+Prevent eye strain, maintain focus, and boost productivity with customizable reminders and advanced features.
+
+** Features
+
+*** Customizable Reminders
+Prevent eye strain, improve productivity, and maintain focus during long work sessions.
+
+- Customizable reminder durations
+- Adjustable interval settings
+- Editable reminder text for personalization
+
+#+BEGIN_QUOTE
+"Best Eye Strain Relief App for Computer Users"
+#+END_QUOTE
+
+[[https://utfs.io/f/93hqarYp4cDdX2WsWpu0qrePa5DMfGYLJ8imsxU7z6XtIZHu][Feature Demo]]
+
+*** Multiple Themes
+Switch between light and dark themes or choose from various unique color schemes to suit your workspace.
+
+- Multiple Reminder Screen themes to choose from
+- App Dark mode support
+- App Light mode support
+
+#+BEGIN_QUOTE
+"Screen Time Tracker and Break Reminder App"
+#+END_QUOTE
+
+[[https://utfs.io/f/93hqarYp4cDdATITuEkNsu2tghpYOvrPweEdIUQCoaGHlzZV][Feature Demo]]
+
+*** Usage Statistics
+Monitor your daily screen time and track trends.
+
+- Daily, Weekly, Monthly, Yearly, and All-Time device usage tracking
+- Comprehensive usage analytics with visual graphs and progress reports
+
+#+BEGIN_QUOTE
+"Free Screen Break Reminder App for Healthy Eyes"
+#+END_QUOTE
+
+[[https://utfs.io/f/93hqarYp4cDdVJo1Bcrgq56ih4PEWRb7eGL3UmpudlKaTfN1][Feature Demo]]
+
+*** Workday Setup and Scheduling
+Plan your workdays efficiently with custom schedules.
+
+- Customizable workday settings
+- Daily scheduling flexibility
+- Automated reminders for work-hour breaks
+
+#+BEGIN_QUOTE
+"Customizable Work Break Timer for Office Workers"
+#+END_QUOTE
+
+[[https://utfs.io/f/93hqarYp4cDdeyfjt8AGUrMQKVoXBI75tih4E9gWPzmLdf16][Feature Demo]]
+
+*** Comprehensive Customization Settings
+Boost productivity and focus with advanced settings.
+
+- Pomodoro technique integration
+- Strict Mode for enforced breaks
+- Customizable notification sounds
+- Run on Startup switch
+- Set your daily screen usage limit
+
+#+BEGIN_QUOTE
+"Pomodoro Timer with Break Reminders for Productivity"
+#+END_QUOTE
+
+[[https://utfs.io/f/93hqarYp4cDdWlTbTT2ZbSGxFhzOli7j10ntQHMWJ539Pod2][Feature Demo]]
+
+*** Activate License Key
+Unlock premium features and get seamless updates.
+
+- Easy license activation process
+- Access to exclusive premium features
+- Regular software updates and support
+
+#+BEGIN_QUOTE
+"Top App to Prevent Computer Vision Syndrome (CVS) and RSI"
+#+END_QUOTE
+
+[[https://utfs.io/f/93hqarYp4cDdWJmmWS2ZbSGxFhzOli7j10ntQHMWJ539Pod2][Feature Demo]]
 * Welcome to the Blink Eye Wiki
 
 ** Overview
