@@ -1,0 +1,195 @@
+* Welcome to the Blink Eye Wiki
+
+** Overview
+*Blink Eye* is a minimalist, cross-platform eye-care reminder app designed to reduce eye strain and enhance productivity. It follows the 20-20-20 rule, which encourages taking a 20-second break every 20 minutes to focus on an object at least 20 feet away. Whether you're working on Windows, macOS, or Linux, Blink Eye offers a customizable, user-friendly experience to help maintain your digital well-being.
+
+*** Features
+- Customizable Reminder Timers: Personalize timers to stay focused and balanced.
+- Diverse Themes: Choose from light, dark, and colorful themes to match your mood.
+- Usage Statistics: Track daily, weekly, and lifetime device usage.
+- Workday Setup: Schedule custom work hours for targeted reminders.
+- Pomodoro Timer: Enhance productivity with structured work/break intervals.
+- License Key Activation: Unlock premium features and updates easily.
+- Run on Startup: Seamlessly integrate Blink Eye into your daily routine.
+- Custom Sounds and Texts: Tailor notifications to suit your preferences.
+
+Learn more on the [[https://blinkeye.com][Official Website]].
+
+** Getting Started
+
+*** Desktop Application Setup
+**** Prerequisites
+- [[https://www.rust-lang.org/][Rust]]
+- [[https://doc.rust-lang.org/cargo/][Cargo]]
+- [[https://tauri.app/][Tauri]]
+- [[https://bun.sh/][Bun]]
+
+**** Steps
+1. Clone the repository:
+   #+BEGIN_SRC shell
+   git clone https://github.com/your-username/blink-eye.git
+   #+END_SRC
+2. Install dependencies:
+   #+BEGIN_SRC shell
+   bun install
+   #+END_SRC
+3. Change directory to `src-tauri`:
+   #+BEGIN_SRC shell
+   cd src-tauri
+   cargo install
+   #+END_SRC
+4. Run the app in development mode:
+   #+BEGIN_SRC shell
+   bun run tauri dev
+   #+END_SRC
+
+*** Website Setup
+**** Prerequisites
+- [[https://nodejs.org/][Node.js]]
+- [[https://bun.sh/][Bun]]
+
+**** Steps
+1. Change directory to `website`:
+   #+BEGIN_SRC shell
+   cd website
+   #+END_SRC
+2. Install dependencies:
+   #+BEGIN_SRC shell
+   bun install
+   #+END_SRC
+3. Run the website in development mode:
+   #+BEGIN_SRC shell
+   bun run dev
+   #+END_SRC
+
+** How Blink Eye Helps
+
+*** Eye Care and Protection
+Reduce digital strain, prevent Computer Vision Syndrome (CVS), and improve overall eye health with regular breaks.
+
+*** Physical Health
+Encourage better posture and prevent Repetitive Strain Injuries (RSI).
+
+*** Mental Wellness
+Boost focus and mindfulness while reducing stress.
+
+*** Healthy Screen Habits
+Develop disciplined screen-time practices for long-term benefits.
+
+Learn more on the [[https://blinkeye.com/howblinkeyehelps][How Blink Eye Helps]] page.
+
+** Pricing Plans
+Blink Eye offers a flexible pricing model to suit all users. Basic features are completely free, but if you'd like to unlock premium features such as advanced customization, usage tracking, and workday setups, you can purchase a license key. You can also enjoy all premium features with a *7-day free trial*.
+
+*** Choose the Right Plan for You
+Affordable plans packed with the best features to enhance productivity, encourage healthy habits, and maintain focus.
+
+**** Monthly Plans
+- *1 Device*: $1.99/month
+  - Flexible plan for solo users—cancel anytime.
+  - Access for 1 device.
+  - Includes all premium features.
+  - [[https://blinkeye.com/pricing][Get a License]]
+- *3 Devices*: $5.49/month
+  - Best for families—access premium features on up to 3 devices.
+  - Cancel anytime.
+  - Rich library of customizable reminder screens.
+  - Detailed device usage (weekly, monthly, lifetime).
+  - Workday and worktime setup for smarter reminders.
+  - [[https://blinkeye.com/pricing][Get a License]]
+- *5 Devices*: $9.49/month
+  - Ideal for teams—manage up to 5 devices effortlessly.
+  - Cancel anytime.
+  - Includes all premium features.
+  - [[https://blinkeye.com/pricing][Get a License]]
+
+**** Yearly Plans (Save More)
+- *1 Device*: $8.99/year
+  - Save $16.89 compared to the monthly plan.
+  - Access for 1 device.
+  - Includes free updates and all premium features.
+  - [[https://blinkeye.com/pricing][Get a License]]
+- *3 Devices*: $22.99/year
+  - Affordable for families—save $9.89 annually.
+  - Access for 3 devices.
+  - Includes advanced usage tracking and customizable reminders.
+  - [[https://blinkeye.com/pricing][Get a License]]
+- *5 Devices*: $34.99/year
+  - Best for teams—save $17.89 annually.
+  - Access for 5 devices.
+  - Includes all features of the yearly plan.
+  - [[https://blinkeye.com/pricing][Get a License]]
+
+**** Lifetime Plans (One-Time Payment)
+- *1 Device*: $15.99
+  - One-time payment—perfect for solo users.
+  - Access for 1 device.
+  - Lifetime access to premium features and updates.
+  - [[https://blinkeye.com/pricing][Get a License]]
+- *3 Devices*: $44.99
+  - Best value for families or small teams.
+  - Lifetime access for up to 3 devices.
+  - Includes advanced usage tracking, reminder customization, and workday setups.
+  - [[https://blinkeye.com/pricing][Get a License]]
+- *5 Devices*: $69.99
+  - Ideal for teams and power users.
+  - Access for 5 devices.
+  - Lifetime updates with no renewals.
+  - [[https://blinkeye.com/pricing][Get a License]]
+
+*** Free Trial
+Try all premium features for *7 days* before committing to a plan. No credit card required for the trial.
+
+*** Features Included in Premium Plans
+- Customizable Reminder Timers and Texts.
+- Rich library of themes for personalization.
+- Advanced usage statistics (daily, weekly, monthly, lifetime).
+- Workday scheduling for tailored reminders.
+- Pomodoro timer for productivity.
+- Run on Startup for seamless integration.
+- Priority updates and customer support.
+
+
+Details about plans are available on the [[https://blinkeye.com/pricing][Pricing Page]].
+
+** Contribution Guide
+We welcome contributions! Here’s how you can get started:
+
+1. *Fork* the repository.
+2. Clone the repository:
+   #+BEGIN_SRC shell
+   git clone https://github.com/your-username/blink-eye.git
+   #+END_SRC
+3. Create a new branch:
+   #+BEGIN_SRC shell
+   git checkout -b my-branch
+   #+END_SRC
+4. Make your changes.
+5. Commit and push:
+   #+BEGIN_SRC shell
+   git commit -m "Your message"
+   git push origin my-branch
+   #+END_SRC
+6. Open a pull request.
+
+For detailed instructions, refer to `CONTRIBUTING.md`.
+
+** Support the Project
+If Blink Eye has improved your productivity or well-being, consider supporting its development.
+
+[[https://www.buymeacoffee.com/nomandhoni][Buy Me A Coffee]]
+
+** License
+- *Open Source*: Licensed under [[https://www.gnu.org/licenses/gpl-3.0.en.html][GNU GPL v3]] with additional commercial restrictions.
+- *Commercial License*: For business use, contact [[mailto:alnoman.dhoni@gmail.com][Noman Dhoni]].
+
+** Contact
+For inquiries, feedback, or support, reach out:
+- *Email*: [[mailto:alnoman.dhoni@gmail.com][alnoman.dhoni@gmail.com]]
+- *Twitter*: [[https://twitter.com/nomandhoni][@nomandhoni]]
+
+** Quick Links
+- [[https://github.com/your-username/blink-eye][GitHub Repository]]
+- [[https://blinkeye.com][Official Website]]
+- [[https://blinkeye.com/changelog][Changelog]]
+- [[https://blinkeye.com/privacy][Privacy Policy]]
